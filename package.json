@@ -1,0 +1,7 @@
+{
+  "name": "codepulse-ai",
+  "version": "1.0.0",
+  "description": "AI Code Intelligence and Automated Debugging Assistant demo",
+  "type": "module",
+  "scripts": { "start": "node server.js" }
+}
